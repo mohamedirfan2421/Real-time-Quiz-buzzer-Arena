@@ -1,0 +1,6 @@
+{
+  "name": "PragatiX Buzzer",
+  "description": "Real-time mobile-first quiz buzzer system with multi-venue isolation, atomic server-side timing, and live host monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
